@@ -69,10 +69,6 @@ A full-stack rental booking platform featuring:
 
 **Tech:** Node.js, Express.js, MongoDB, Cloudinary
 
-## 📸 Screenshots
-
-Add screenshots of your portfolio here.
-
 ## ⚙️ Installation
 
 Clone the repository:
