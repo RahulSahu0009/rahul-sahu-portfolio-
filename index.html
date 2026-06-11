@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#hero" class="nav-logo">
+      rahul@dev:~$
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Hire Me</a>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1 class="hero-name">
+          <span class="line-1">Hi, I'm Rahul</span>
+          <span class="line-2">Full Stack Web Developer</span>
+        </h1>
+        <div class="hero-title">
+          <span class="title-bracket"><-- </span>
+              <span>Information Technology Student & Full Stack Developer.</span><span>Built 5+ Real-World Projects with
+                MERN Stack.</span><span>Full Stack Developer Specializing in React & Node.js</span>
+              <span class="title-bracket">--></span>
+        </div>
+        <p class="hero-desc">
+
+        </p>
+        <div class="hero-ctas">
+          <a href="/Rahul_resume.pdf" download class="btn-resume">
+            <i class="fa-solid fa-download"></i>
+            Resume
+          </a>
+          <div class="cta-row">
+            <a href="#projects" class="btn-primary">
+              View My Work
+            </a>
+            <a href="#contact" class="btn-secondary">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- TERMINAL -->
+      <div class="wrap">
+        <div class="bar">
+          <div class="dot d-red"></div>
+          <div class="dot d-yellow"></div>
+          <div class="dot d-green"></div>
+          <span class="title">rahul@portfolio:~</span>
+        </div>
+        <div class="screen" id="screen"></div>
+        <div style="background:var(--bg);padding:4px 20px 16px;border-top:1px solid #1e2530;">
+          <div class="prompt-line">
+            <span class="ps1">guest@rahul:~$&nbsp;</span>
+            <input id="cmd-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-title reveal">Who <em>I Am</em></div>
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-avatar-wrap">
+          <div class="about-avatar">
+            <img src="/Rahul.png" alt="Rahul">
+            <div class="avatar-label">
+              <div style="text-align: center;">Rahul · Full Stack Developer()</div>
+              <div style="color:var(--interactive); margin-top:4px; text-align: center;"> Available for projects</div>
+            </div>
+          </div>
+          <div class="about-tag about-tag-1">React &amp; Node Expert</div>
+          <div class="about-tag about-tag-2">Full Stack Dev</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <h3 class="about-title reveal reveal-delay-1"><span>Hi People!</span></h3>
+        <p class="about-desc reveal reveal-delay-2">
+          I'm a third-year Information Technology student at Thakur Shyamnarayan Engineering College with a passion for
+          Full Stack Development and software engineering.
+        </p>
+        <p class="about-desc reveal reveal-delay-2">
+          I enjoy building modern web applications using the MERN stack while continuously strengthening my skills in
+          Data Structures & Algorithms, problem-solving, and web development. I'm always exploring new technologies,
+          taking on challenging projects.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-title reveal">Tech I <em>Master</em></div>
+    <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <div class="cat-icon"><i class="fa-solid fa-code"></i></div>
+        <div class="cat-title">Languages</div>
+        <div class="tech-list">
+          <div class="tech-grid">
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#f7df1e;color:#000;font-size:13px;font-weight:800;">
+                <i class="fa-brands fa-square-js"></i>
+              </div>JavaScript
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#f89820;color:#fff;font-size:13px;font-weight:800;">
+                <i class="fa-brands fa-java"></i>
+              </div>
+              Java
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#3776ab;color:#fff;font-size:13px;font-weight:800;">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              Python
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#00599c;color:#fff;font-size:13px;font-weight:800;">
+                <i class="fa-brands fa-c"></i>
+              </div>
+              C
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="cat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        <div class="cat-title">Frontend</div>
+        <div class="tech-list">
+          <div class="tech-grid">
+            <div class="tech-item tech-chip">
+              <div class="tech-icon"
+                style="background:#20232a;border:1px solid #61dafb;font-size:10px;color:#61dafb;font-weight:700;"><i class="fa-brands fa-react"></i>
+              </div>React
+            </div>
+            <div class="tech-item tech-chip">
+            <div class="tech-icon" style="background:#e34f26;color:#fff;font-size:12px;font-weight:800;">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              HTML5
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#1572b6;color:#fff;font-size:12px;font-weight:800;">
+                C3
+              </div>
+              CSS3
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#06b6d4;color:#fff;font-size:12px;font-weight:200;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.--><path d="M320 128C234.7 128 181.3 170.7 160 256C192 213.3 229.3 197.3 272 208C296.3 214.1 313.7 231.8 333 251.3C364.4 283.1 400.7 320 480 320C565.3 320 618.7 277.3 640 192C608 234.7 570.7 250.7 528 240C503.7 233.9 486.3 216.2 467 196.7C435.6 164.9 399.3 128 320 128zM160 320C74.7 320 21.3 362.7 0 448C32 405.3 69.3 389.3 112 400C136.3 406.1 153.7 423.8 173 443.3C204.4 475.1 240.7 512 320 512C405.3 512 458.7 469.3 480 384C448 426.7 410.7 442.7 368 432C343.7 425.9 326.3 408.2 307 388.7C275.6 356.9 239.3 320 160 320z"/></svg></div>
+              Tailwind CSS
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#7952b3;color:#fff;font-size:12px;font-weight:800;">
+                <i class="fa-brands fa-bootstrap"></i>
+              </div>
+              Bootstrap
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#646cff;color:#fff;font-size:12px;font-weight:800;">
+                V
+              </div>
+              Vite
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="cat-icon"><i class="fa-solid fa-server"></i></div>
+        <div class="cat-title">Backend</div>
+        <div class="tech-list">
+          <div class="tech-grid">
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#339933;color:#fff;font-size:13px;font-weight:700;"><i class="fa-brands fa-node-js"></i></div>
+              Node.js
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#000;color:#fff;font-size:11px;font-weight:700;">ex</div>Express
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#000;color:#fff;font-size:11px;font-weight:700;">RPI</div>REST APIs
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-3">
+        <div class="cat-icon"><i class="fa-solid fa-database"></i></div>
+        <div class="cat-title">Database</div>
+        <div class="tech-list">
+          <div class="tech-grid">
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#00618a;color:#fff;font-size:12px;font-weight:700;">My</div>MySQL
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#13aa52;color:#fff;font-size:13px;"><i class="fa-brands fa-mdb"></i></div>MongoDB
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-4">
+        <div class="cat-icon"><i class="fa-solid fa-wrench"></i></div>
+        <div class="cat-title">Tools</div>
+        <div class="tech-list">
+          <div class="tech-grid">
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#f05032;color:#fff;font-size:12px;font-weight:700;"><i class="fa-brands fa-git-alt"></i></div>Git
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#f05032;color:#fff;font-size:12px;font-weight:700;"><i class="fa-brands fa-github"></i></div>Github
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon" style="background:#000;color:#fff;font-size:11px;font-weight:700;">▲</div>Vercel
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-4">
+        <div class="cat-icon"><i class="fa-solid fa-book"></i></div>
+        <div class="cat-title">Core CS</div>
+        <div class="tech-list">
+          <div class="tech-grid">
+            <div class="tech-item tech-chip">
+              <div class="tech-icon"
+                style="background:#2563eb;color:#fff;font-size:12px;font-weight:700;">
+                CN
+              </div>
+              Computer Networks
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon"
+                style="background:#059669;color:#fff;font-size:12px;font-weight:700;">
+                DB
+              </div>
+              DBMS
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon"
+                style="background:#dc2626;color:#fff;font-size:12px;font-weight:700;">
+                OS
+              </div>
+              OS
+            </div>
+            <div class="tech-item tech-chip">
+              <div class="tech-icon"
+                style="background:#7c3aed;color:#fff;font-size:12px;font-weight:700;">
+                OOP
+              </div>
+              OOPs
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-title reveal">Selected <em>Projects</em></div>
+    <div class="projects-grid">
+
+      <div class="project-card featured reveal">
+        <div class="project-card-bg"></div>
+        <div class="project-card-inner">
+          <div class="project-name">LeadFlow CRM</div>
+          <p class="project-desc">A full-stack lead management CRM featuring lead tracking, advanced filtering,
+            analytics dashboards, and complete CRUD operations. Built with React, Express, MongoDB, and Recharts to help
+            teams monitor pipeline performance and manage customer relationships efficiently.</p>
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Express</span>
+            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">Recharts</span>
+          </div>
+          <div class="project-links">
+            <a href="https://leadmanagementcrm.vercel.app/" class="project-link project-link-primary"><i
+                class="fa-solid fa-arrow-up-right-from-square"></i>Live Demo</a>
+            <a href="https://github.com/RahulSahu0009/lead_management_System"
+              class="project-link project-link-secondary"><i class="fa-brands fa-github"></i>GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-card-bg"></div>
+        <div class="project-card-inner">
+          <div class="project-name">StayFinder – A Rental Platform</div>
+          <p class="project-desc">A travel booking platform with property listings, reviews, reservations, secure
+            authentication, Cloudinary image uploads, Stripe payments, and AI-powered search capabilities for
+            discovering destinations and accommodations.</p>
+          <div class="project-tags">
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">Express</span>
+            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">Cloudinary</span>
+          </div>
+          <div class="project-links">
+            <a href="" class="project-link project-link-primary" target="_blank"><i
+                class="fa-solid fa-arrow-up-right-from-square"></i>Live Demo</a>
+            <a href="https://github.com/RahulSahu0009/airbnb-clone" class="project-link project-link-secondary"
+              target="_blank"><i class="fa-brands fa-github"></i>GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="experience">
+    <div class="section-title reveal">My <em>Story</em> So Far</div>
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-date">2024 — 2028</div>
+        <div class="timeline-role">B.E. in Information Technology(CGPA: 8.5)</div>
+        <div class="timeline-company">Thakur Shyamnarayan Engineering College <span></span></div>
+
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-1">
+        <div class="timeline-date">2023</div>
+        <div class="timeline-role">Higher Secondary Certificate(HSC)</div>
+        <div class="timeline-company">Maharashtra State Board of Secondary and Higher Secondary</div>
+
+      </div>
+
+      <div class="timeline-item reveal reveal-delay-2">
+        <div class="timeline-date">2021</div>
+        <div class="timeline-role">Secondary School Certificate (89.80%)</div>
+        <div class="timeline-company">Maharashtra State Board of Secondary and Higher Secondary</div>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-info">
+      <h2 class="reveal">Let's Build<br>Something <em>Great</em> </h2>
+      <div class="contact-socials reveal reveal-delay-2">
+        <a href="mailto:rahulsahu6869@gmail.com" class="social-link">
+          <div class="social-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="social-text">rahulsahu6869@gmail.com</div>
+          <div class="social-arrow">→</div>
+        </a>
+        <a href="https://www.linkedin.com/in/rahul-sahu-62790831a" class="social-link" target="_blank">
+          <div class="social-icon">
+            <i class="fa-brands fa-linkedin"></i>
+          </div>
+          <div class="social-text">linkedin.com/in/rahul-sahu-62790831a</div>
+          <div class="social-arrow">→</div>
+        </a>
+        <a href="https://github.com/RahulSahu0009" class="social-link" target="_blank">
+          <div class="social-icon">
+            <i class="fa-brands fa-github"></i>
+          </div>
+          <div class="social-text">github.com/RahulSahu0009</div>
+          <div class="social-arrow">→</div>
+        </a>
+        <a href="https://leetcode.com/u/rahulsahu09/" class="social-link" target="_blank">
+          <div class="social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+              <path
+                d="M331.4 73.3C342.5 61.5 361.1 60.8 373 71.9C384.9 83 385.5 101.7 374.4 113.5L331.4 159.5C352.9 162.8 373.5 171.3 390.5 185.1L465.1 245.4C477.7 255.6 479.7 274.2 469.5 286.8C459.3 299.4 440.8 301.4 428.1 291.2L353.5 230.9C327.3 209.8 281.6 212.7 259 236.8L177 325C155.5 348 157.9 385 182.6 409.2L273.8 498.6C298.7 522.6 339.4 522.6 363.9 498.2L415 447.2C426.5 435.7 445.1 435.7 456.6 447.3C468.1 458.9 468 477.5 456.5 489L405.4 540C358.3 587.1 281.4 587.7 233.5 541.6L141.5 451.4C94.6 405.3 90 331.9 134 284.7L331.4 73.3zM507.7 337.2C523.9 337.2 537.1 350.4 537.1 366.7C537.1 383 523.9 396.2 507.7 396.2L290.8 396.2C274.6 396.2 261.4 383 261.4 366.7C261.4 350.4 274.6 337.2 290.8 337.2L507.7 337.2z"
+                style="fill:currentColor;" />
+            </svg>
+          </div>
+          <div class="social-text">leetcode.com/rahulsahu09</div>
+          <div class="social-arrow">→</div>
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-copy">
+      <i class="fa-regular fa-copyright"></i>2026
+      <a href="https://github.com/RahulSahu0009" target="_blank" rel="noopener noreferrer">
+        Rahul Sahu
+      </a>
+      · Built with ☕ and countless commits.
+    </div>
+
+    <a href="#hero" class="footer-back">
+      Back to top ↑
+    </a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
