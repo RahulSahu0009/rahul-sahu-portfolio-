@@ -168,7 +168,7 @@ nav {
   align-items: center;
   position: relative;
   overflow: hidden;
-  padding: 120px 60px 80px;
+  padding: 60px 60px;
 }
 
 .hero-bg {
@@ -418,6 +418,13 @@ nav {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+
+@media (max-width: 768px) {
+    .hero-inner {
+        flex-direction: column;
+    }
 }
 
 /* ── TERMINAL ── */
@@ -1293,6 +1300,12 @@ footer {
 }
 
 /* ── RESPONSIVE ── */
+@media (max-width:768px){
+    .contact-socials{
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 1300px) {
   .wrap {
     width: 420px;
@@ -1301,15 +1314,26 @@ footer {
     gap: 40px;
   }
 }
+@media (max-width: 1024px) {
+  .nav-links {
+    display: none;
+  }
+
+  nav {
+    padding: 16px 20px;
+  }
+
+
+  .btn-resume {
+    margin-left: 0;
+  }
+}
 
 @media (max-width: 1024px) {
   .skills-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-  .hero-inner {
-    flex-direction: column;
-    gap: 60px;
-  }
+
   .wrap {
     width: 100%;
     max-width: 600px;
@@ -1319,40 +1343,9 @@ footer {
   }
 }
 
-@media (max-width: 900px) {
-  nav {
-    padding: 18px 24px;
-  }
-  .nav-links {
-    display: none;
-  }
-  section {
-    padding: 80px 24px;
-  }
-  #hero {
-    padding: 100px 24px 80px;
-  }
-  .about-grid {
-    grid-template-columns: 1fr;
-  }
-  .about-avatar {
-    width: 100%;
-    height: 280px;
-  }
-  .about-tag-1,
-  .about-tag-2 {
-    right: 0;
-  }
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-  .project-card.featured {
-    grid-column: span 1;
-  }
-  footer {
-    flex-direction: column;
-    gap: 16px;
-    text-align: center;
+@media (max-width:1024px){
+  .hero-name{
+      white-space: normal;
   }
 }
 
@@ -1368,5 +1361,40 @@ footer {
   }
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+
+  #hero {
+    min-height: auto;
+    padding: 90px 24px 30px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 0;
+  }
+
+  .btn-resume {
+    margin-left: 0;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  nav {
+    padding: 16px 20px;
   }
 }
