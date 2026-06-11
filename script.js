@@ -170,9 +170,9 @@ const COMMANDS = {
   help() {
     return [
       { t: "Available commands: ", c: "c-dim" },
-      { t: "about, skills, projects, clear\n", c: "c-cyan" },
+      { t: "about, techstacks, projects, clear\n", c: "c-cyan" },
       { t: "Fun commands: ", c: "c-dim" },
-      { t: "guess, rps", c: "c-yellow" },
+      { t: "coffee, guess, rps", c: "c-yellow" },
     ];
   },
 
@@ -187,32 +187,35 @@ const COMMANDS = {
       { t: "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━", c: "c-dim" },
     ];
   },
-  skills() {
+  techstacks() {
     return [
       { t: "[Languages]   ", c: "c-yellow" },
-      { t: "JavaScript · TypeScript · Python · Rust\n", c: "c-white" },
+      { t: "JavaScript · Java · Python\n", c: "c-white" },
       { t: "[Frontend]    ", c: "c-yellow" },
-      { t: "React · Next.js · TailwindCSS · Framer\n", c: "c-white" },
+      { t: "React · HTML5 · CSS3 · TailwindCSS · Bootstrap\n", c: "c-white" },
       { t: "[Backend]     ", c: "c-yellow" },
-      { t: "Node.js · Express · FastAPI · PostgreSQL\n", c: "c-white" },
+      { t: "Node.js · Express\n", c: "c-white" },
+      { t: "[Databases]   ", c: "c-yellow" },
+      { t: "MongoDB · MySQL\n", c: "c-white" },
       { t: "[Tools]       ", c: "c-yellow" },
-      { t: "Git · Docker · AWS · Figma · Linux", c: "c-white" },
+      { t: "Git · GitHub", c: "c-white" },
     ];
   },
   projects() {
+  return [
+    { t: "01. ", c: "c-green" },
+    { t: "LeadFlow CRM", c: "c-white" },
+    { t: " — Full-Stack Lead Management CRM · React + Express + MongoDB + Recharts\n", c: "c-dim" },
+
+    { t: "02. ", c: "c-green" },
+    { t: "StayFinder", c: "c-white" },
+    { t: " — Rental Booking Platform · Node.js + Express + MongoDB + Cloudinary", c: "c-dim" },
+  ];
+},
+coffee() {
     return [
-      { t: "01. ", c: "c-green" },
-      { t: "Nexus", c: "c-white" },
-      { t: " — SaaS platform · Next.js + Supabase\n", c: "c-dim" },
-      { t: "02. ", c: "c-green" },
-      { t: "Pulse", c: "c-white" },
-      { t: " — analytics dashboard · React + D3.js\n", c: "c-dim" },
-      { t: "03. ", c: "c-green" },
-      { t: "Echo", c: "c-white" },
-      { t: " — social network · React Native + GraphQL\n", c: "c-dim" },
-      { t: "04. ", c: "c-green" },
-      { t: "Forge", c: "c-white" },
-      { t: " — e-commerce · Next.js + Stripe", c: "c-dim" },
+      { t: "☕ Brewing code...\n\n", c: "c-green" },
+      { t: "Coffee Level: ████████░░ 80%", c: "c-white" }
     ];
   },
   guess() {
